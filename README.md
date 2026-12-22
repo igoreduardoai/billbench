@@ -79,4 +79,4 @@ Python 3.10+ standard library only. The runner stops before any call that would 
 `billbench/engine.py` (Core ground truth + simulated mistakes) · `billbench/expert.py` (Expert and control tasks, arithmetic, sources) · `billbench/tasks.py` (Core tasks) · `billbench/grader.py` · `billbench/run.py` · `billbench/report.py` · `docs/TASKS.md` (every prompt, answer and named mistake) · `docs/SOURCES.md` · `tests/` · `results/`
 
 ## Author
-Igor Eduardo (Austin, TX): founder of Cortexa Social Inc, Antler Founder Residency (F26, Austin), 15 years as an entrepreneur, A.S. Solo submission. MIT License.
+Igor Eduardo (Austin, TX): Antler Founder Residency (F26, Austin), 15 years as an entrepreneur, A.S. Solo submission. MIT License.
