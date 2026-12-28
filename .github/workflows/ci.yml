@@ -1,0 +1,27 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests (ground truth and grader self-tests)
+        run: python -m unittest discover -s tests -t . -v
+      - name: List tasks and answers
+        run: python -m billbench.run --dry
+      - name: Rebuild the scoreboard from the locked final results
+        run: python -m billbench.report results/final
+      - name: Locked results were not modified by the report step
+        run: git diff --exit-code -- results/

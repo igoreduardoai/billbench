@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use BillBench, please cite it as below."
+title: "BillBench: a deterministic, cent-exact benchmark of US medical-bill math in language models"
+authors:
+  - family-names: Eduardo
+    given-names: Igor
+    alias: igoreduardoai
+    orcid: "https://orcid.org/0009-0005-6288-1135"
+type: software
+repository-code: "https://github.com/igoreduardoai/billbench"
+url: "https://github.com/igoreduardoai/billbench"
+license: MIT
+date-released: "2026-11-05"
+keywords:
+  - benchmark
+  - evaluation
+  - large language models
+  - medical billing
+  - healthcare
+  - No Surprises Act
+  - Medicare
